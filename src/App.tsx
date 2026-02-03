@@ -1,20 +1,6 @@
 import { MantineProvider, createTheme } from "@mantine/core";
-import type { MantineColorsTuple } from "@mantine/core";
 import "@mantine/core/styles.css";
 import Home from "./pages/Home";
-
-const violetBrand: MantineColorsTuple = [
-  "#f5f0ff",
-  "#e6dbff",
-  "#cbb5ff",
-  "#ae8cff",
-  "#9b6cff",
-  "#8a2be2", // PRIMARY
-  "#7a24c8",
-  "#651ea5",
-  "#4e177e",
-  "#2e0d4d",
-];
 
 const theme = createTheme({
   fontFamily: "Inter, system-ui, sans-serif",
